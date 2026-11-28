@@ -2,26 +2,27 @@
 
 ## このサイトについて
 
-**架空のピラティススタジオ「pilates studio ARC」を想定した、自主制作の見本です。**
+**架空のピラティススタジオ「ARC Pilates Studio」を想定した、自主制作の見本です。**
 店名・住所・電話番号・料金・体験者の感想・インストラクターは、すべて架空です。
 実在のスタジオ、人物、団体とは関係ありません。実案件として紹介しません。
 
 申し込みフォームは確認画面まで動きますが、**どこにも送信されません**（サーバーを持たない静的ページです）。
 
-## 写真
+## 写真（2026-11-29 の版）
 
-[Unsplash](https://unsplash.com) の無償ライセンス（商用利用可・帰属表示は任意）の写真のみを使用しています。
-Unsplash+（有料・透かし入り）の写真は使っていません。3点とも配信URLが `images.unsplash.com/photo-` で始まる無償枠のものです。
+ページ内の画像は webp にしてHTMLへ直接埋め込んでいる。内訳は次のとおり。
 
-| ファイル | 撮影者 | 出典 |
-|---|---|---|
-| `hero` | ROXANA POPOVICI | https://unsplash.com/photos/UrUF21P1e-M |
-| `studio` | Ahmet Kurt | https://unsplash.com/photos/2sXYx7sd-kg |
-| `lesson` | ROXANA POPOVICI | https://unsplash.com/photos/Zp4APUiwEsM |
+| 使い所 | 出どころ |
+|---|---|
+| スタジオの写真 | Ahmet Kurt（[Unsplash](https://unsplash.com/photos/2sXYx7sd-kg) の無償ライセンス・帰属表示は任意） |
+| 表紙とインストラクター紹介 | このサイト案のために生成した画像。実在の人物ではない |
+
+Unsplash+（有料・透かし入り）の写真は使っていない。
 
 ## 書体
 
-Google Fonts の Zen Kaku Gothic New（本文）と Jost（欧文・数字）。どちらも SIL Open Font License。
+Zen Old Mincho（見出し・和文）と Source Sans（欧文・数字）。どちらも SIL Open Font License で、
+ライセンス本文はページ内に収めてある。
 
 ## 中身についての線引き
 
